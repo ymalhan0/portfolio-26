@@ -151,6 +151,7 @@ html,body{overflow-x:clip}</style>
 }
 </style>
 <style>.cs-pn-card{transition:transform .15s ease, box-shadow .15s ease}.cs-pn-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.06)}</style>
+<style>.cs-pn img{cursor:pointer}</style>
 </head>
 <body>
 <div class="pill-float"><div><a class="back-pill" href="index.html" style="align-self: flex-start; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 999px; background: #DDE3FA; color: #2A3F94; font-size: 15px; font-weight: 600; text-decoration: none">← All Work</a></div></div>
@@ -205,7 +206,7 @@ class Component extends DCLogic {
     if (!lb || !cur) return null;
     const big = lb.querySelector('.lb-img'), vid = lb.querySelector('.lb-vid'), x = lb.querySelector('.lb-close');
     const pick = (t) => {
-      const im = t && t.closest ? t.closest('main img, main video') : null;
+      const im = t && t.closest ? t.closest('main img, main video') : null; if (im && im.closest('.cs-pn')) return null;
       return im && im.getBoundingClientRect().width >= 120 ? im : null;
     };
     const open = (im) => {
