@@ -121,13 +121,28 @@ main img{cursor:zoom-in}
 .cs-nav a.is-active{border-left-color:#053242!important;color:#04232D!important}
 main [id]{scroll-margin-top:24px}
 html,body{overflow-x:clip}</style>
+<style>
+.pill-float{display:none;position:fixed;top:0;left:0;right:0;z-index:1;pointer-events:none;font-family:Inter,system-ui,sans-serif}
+.pill-float>div{max-width:1200px;margin:0 auto;padding:32px 24px 0;box-sizing:content-box}
+.pill-float .back-pill{pointer-events:auto;display:inline-flex}
+@media (min-width: 900px){
+ .pill-float{display:block}
+ .hero{gap:0!important}
+ .hero>.back-pill{visibility:hidden;margin-bottom:20px}
+ .hero>:not(.back-pill),.hero-strip{position:relative;z-index:2;background:#F5F5F5}
+ .hero>:not(.back-pill):not(:last-child){padding-bottom:20px}
+ .hero>div{margin-top:0!important;padding-top:16px}
+ .cs-nav{top:94px!important}
+}
+</style>
 </head>
 <body>
+<div class="pill-float"><div><a class="back-pill" href="index.html" style="align-self: flex-start; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 999px; background: #D2E1E6; color: #053242; font-size: 15px; font-weight: 600; text-decoration: none">← All work</a></div></div>
 
 <div class="sk-paper" style="font-family: Inter, system-ui, sans-serif; color: #04232D; min-height: 100vh; background-color: #F5F5F5">
 <!-- Hero -->
 <!-- Body: side nav + content -->
-<section style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 0; display: flex; flex-direction: column; gap: 20px">
+<section class="hero" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 0; display: flex; flex-direction: column; gap: 20px">
 <a class="back-pill" href="index.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 999px; background: #D2E1E6; color: #053242; font-size: 15px; font-weight: 600; text-decoration: none">← All work</a>
 <h1 style="margin: 0; font-weight: 600; font-size: clamp(36px, 4.8vw, 58px); line-height: 1.08; letter-spacing: -0.03em; width: 100%; max-width: 1178px; box-sizing: border-box">From faster field work to <span class="sk-hl"><span>AI assisted planning</span><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 300 20"><path d="M4 12 C 60 5, 140 15, 296 8" fill="none" stroke="#C4D8DF" stroke-linecap="round" stroke-width="9"></path></svg></span>. <span aria-hidden="true" style="color: #476F7C; font-size: 0.7em">✿</span></h1>
 <div style="display: flex; flex-direction: column; gap: 56px; margin-top: 16px">
@@ -156,7 +171,7 @@ html,body{overflow-x:clip}</style>
 </div>
 </div>
 </section><div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 0; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px 56px; position: relative">
-<nav aria-label="Case study sections" class="cs-nav" style="flex: 1 1 170px; max-width: 200px; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: 15px; font-weight: 500"><a class="back-pill back-pill-nav" href="index.html" style="align-self: flex-start; margin-bottom: 18px; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 999px; background: #D2E1E6; color: #053242; font-size: 15px; font-weight: 600; text-decoration: none">← All work</a>
+<nav aria-label="Case study sections" class="cs-nav" style="flex: 1 1 170px; max-width: 200px; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: 15px; font-weight: 500">
 <p style="margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #476F7C">On this page</p>
 <a href="#intro" style="padding: 9px 12px; border-left: 2px solid #DCE7EB; text-decoration: none; color: #2F515D">Intro</a>
 <a href="#research" style="padding: 9px 12px; border-left: 2px solid #DCE7EB; text-decoration: none; color: #2F515D">Research</a>
