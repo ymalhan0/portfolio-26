@@ -121,34 +121,31 @@ main img{cursor:zoom-in}
 .cs-nav a.is-active{border-left-color:#053242!important;color:#04232D!important}
 main [id]{scroll-margin-top:24px}
 html,body{overflow-x:clip}</style>
-<style>
-.pill-float{display:none;position:fixed;top:0;left:0;right:0;z-index:1;pointer-events:none;font-family:Inter,system-ui,sans-serif}
-.pill-float>div{max-width:1200px;margin:0 auto;padding:32px 24px 0;box-sizing:content-box}
-.pill-float .back-pill{pointer-events:auto;display:inline-flex}
-@media (min-width: 900px){
- .pill-float{display:block}
- .hero{gap:0!important}
- .hero>.back-pill{visibility:hidden;margin-bottom:20px}
- .hero>:not(.back-pill),.hero-strip{position:relative;z-index:2;background:#F5F5F5}
- .hero>:not(.back-pill):not(:last-child){padding-bottom:20px}
- .hero>div{margin-top:0!important;padding-top:16px}
- .cs-nav{top:94px!important}
-}
-</style>
 <style>.cs-pn-card{transition:transform .15s ease, box-shadow .15s ease}.cs-pn-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.06)}</style>
 <style>.cs-pn img{cursor:pointer}</style>
 <style>main img.no-lb{cursor:default}</style>
 <style>.cs-title .flower{display:inline-block;transform:rotate(-8deg);transition:transform .6s ease}
 .cs-title:hover .flower{transform:rotate(172deg)}</style>
+<style id="topnav-css">
+.topnav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:900;display:flex;align-items:center;gap:2px;padding:5px;border-radius:999px;background:rgba(236,236,240,0.82);border:1px solid rgba(20,20,30,0.06);box-shadow:0 6px 20px -10px rgba(20,20,30,0.25);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-family:Inter,system-ui,sans-serif;transition:transform .25s ease,opacity .25s ease;box-sizing:border-box;max-width:calc(100vw - 24px)}
+.topnav a{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:500;line-height:1;color:#5B5B66!important;text-decoration:none!important;white-space:nowrap;transition:background-color .15s ease,color .15s ease}
+.topnav a:hover{background:rgba(20,20,30,0.06);color:#1C1C24!important}
+.topnav a[aria-current="page"]{background:#FFFFFF;color:#1C1C24!important;box-shadow:0 1px 3px rgba(20,20,30,0.10)}
+.topnav a:focus-visible{outline:2px solid #1C1C24;outline-offset:2px}
+.topnav .ext{font-size:13px;opacity:.75}
+.topnav.tn-hide{transform:translate(-50%,-140%);opacity:0}
+@media (max-width:600px){.topnav{top:10px;padding:4px}.topnav a{height:38px;padding:0 12px;font-size:14px}}
+@media (prefers-reduced-motion: reduce){.topnav{transition:none}}
+</style>
+<style id="tn-extra">.hero{padding-top:96px!important}@media (min-width:900px){.cs-nav{top:96px!important}}@media (max-width:600px){.hero{padding-top:72px!important}}</style>
 </head>
 <body>
-<div class="pill-float"><div><a class="back-pill" href="index.html" style="align-self: flex-start; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 999px; background: #D2E1E6; color: #053242; font-size: 15px; font-weight: 600; text-decoration: none">← All work</a></div></div>
+<nav class="topnav" aria-label="Site"><a href="index.html">All Work</a><a href="about.html">About</a><a href="assets/YM_Resume.pdf" target="_blank" rel="noopener">Resume <span class="ext" aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" target="_blank" rel="noopener">LinkedIn <span class="ext" aria-hidden="true">↗</span></a></nav>
 
 <div class="sk-paper" style="font-family: Inter, system-ui, sans-serif; color: #04232D; min-height: 100vh; background-color: #F5F5F5">
 <!-- Hero -->
 <!-- Body: side nav + content -->
 <section class="hero" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 0; display: flex; flex-direction: column; gap: 20px">
-<a class="back-pill" href="index.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 999px; background: #D2E1E6; color: #053242; font-size: 15px; font-weight: 600; text-decoration: none">← All work</a>
 <h1 class="cs-title" style="margin: 0; font-weight: 600; font-size: clamp(36px, 4.8vw, 58px); line-height: 1.08; letter-spacing: -0.03em; width: 100%; max-width: 1178px; box-sizing: border-box">From faster field work to <span class="sk-hl"><span>AI assisted planning</span><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 300 20"><path d="M4 12 C 60 5, 140 15, 296 8" fill="none" stroke="#C4D8DF" stroke-linecap="round" stroke-width="9"></path></svg></span>. <span aria-hidden="true" class="flower" style="color: #476F7C; font-size: 0.7em">✿</span></h1>
 <div style="display: flex; flex-direction: column; gap: 56px; margin-top: 16px">
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px 40px">
@@ -178,16 +175,16 @@ html,body{overflow-x:clip}</style>
 </section><div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 0; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px 56px; position: relative">
 <nav aria-label="Case study sections" class="cs-nav" style="flex: 1 1 170px; max-width: 200px; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: 15px; font-weight: 500">
 <p style="margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #476F7C">On this page</p>
-<a href="#intro" style="padding: 9px 12px; border-left: 2px solid #DCE7EB; text-decoration: none; color: #2F515D">Intro</a>
+<a href="#intro" style="padding: 9px 12px; border-left: 2px solid #DCE7EB; text-decoration: none; color: #2F515D">Overview</a>
 <a href="#research" style="padding: 9px 12px; border-left: 2px solid #DCE7EB; text-decoration: none; color: #2F515D">Research</a>
 <a href="#near-term" style="padding: 9px 12px; border-left: 2px solid #DCE7EB; text-decoration: none; color: #2F515D">Near-Term Designs</a>
 <a href="#vision" style="padding: 9px 12px; border-left: 2px solid #DCE7EB; text-decoration: none; color: #2F515D">Future Vision</a>
-<a href="#recap" style="padding: 9px 12px; border-left: 2px solid #DCE7EB; text-decoration: none; color: #2F515D">Recap</a>
+<a href="#recap" style="padding: 9px 12px; border-left: 2px solid #DCE7EB; text-decoration: none; color: #2F515D">Reflection</a>
 </nav><main style="flex: 999 1 600px; min-width: 0; display: flex; flex-direction: column; gap: 96px; position: relative">
 <!-- INTRO -->
 <section id="intro" style="display: flex; flex-direction: column; gap: 28px; scroll-margin-top: 96px; position: relative">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
-<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #476F7C">INTRO</p>
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #476F7C">Overview</p>
 <h2 style="margin: 0; font-weight: 600; font-size: clamp(26px, 3vw, 36px); line-height: 1.2; letter-spacing: -0.02em">Utilities must prove every required inspection on time, but missing records and disruptions put deadlines at risk.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #1E3E49">Regulators require utilities to inspect and maintain assets on schedule, and to prove it with complete work records: <strong style="color: #04232D">inspections, repairs, service histories, time and materials</strong>.</p><div class="acc" style="padding: 22px 26px; border-radius: 12px; border: 1px solid #053242; display: flex; flex-direction: column; gap: 14px; max-width: 820px; border-width: 1px; border-color: #E1EAED; border-style: solid; background-color: #F4F8F9">
 <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #476F7C">The problem</p>
@@ -487,5 +484,6 @@ function go(){ new Component().componentDidMount(); }
 if(document.readyState!=="loading") go(); else document.addEventListener("DOMContentLoaded",go);
 })();
 </script>
+<script id="topnav-js">(function(){var n=document.querySelector('.topnav');if(!n)return;var y=window.scrollY;window.addEventListener('scroll',function(){var c=window.scrollY;if(window.innerWidth<900&&c>y&&c>120)n.classList.add('tn-hide');else n.classList.remove('tn-hide');y=c;},{passive:true});})();</script>
 </body>
 </html>

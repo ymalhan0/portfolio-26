@@ -16,22 +16,26 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
 <style>img,video{max-width:100%;height:auto}</style>
+<style id="topnav-css">
+.topnav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:900;display:flex;align-items:center;gap:2px;padding:5px;border-radius:999px;background:rgba(236,236,240,0.82);border:1px solid rgba(20,20,30,0.06);box-shadow:0 6px 20px -10px rgba(20,20,30,0.25);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-family:Inter,system-ui,sans-serif;transition:transform .25s ease,opacity .25s ease;box-sizing:border-box;max-width:calc(100vw - 24px)}
+.topnav a{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:500;line-height:1;color:#5B5B66!important;text-decoration:none!important;white-space:nowrap;transition:background-color .15s ease,color .15s ease}
+.topnav a:hover{background:rgba(20,20,30,0.06);color:#1C1C24!important}
+.topnav a[aria-current="page"]{background:#FFFFFF;color:#1C1C24!important;box-shadow:0 1px 3px rgba(20,20,30,0.10)}
+.topnav a:focus-visible{outline:2px solid #1C1C24;outline-offset:2px}
+.topnav .ext{font-size:13px;opacity:.75}
+.topnav.tn-hide{transform:translate(-50%,-140%);opacity:0}
+@media (max-width:600px){.topnav{top:10px;padding:4px}.topnav a{height:38px;padding:0 12px;font-size:14px}}
+@media (prefers-reduced-motion: reduce){.topnav{transition:none}}
+</style>
+<style id="tn-extra">body{padding-top:76px}</style>
 </head>
 
 <body>
+<nav class="topnav" aria-label="Site"><a href="index.html">All Work</a><a href="about.html" aria-current="page">About</a><a href="assets/YM_Resume.pdf" target="_blank" rel="noopener">Resume <span class="ext" aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" target="_blank" rel="noopener">LinkedIn <span class="ext" aria-hidden="true">↗</span></a></nav>
 
     <!-- Page Header -->
 
-    <div class="header">
-        <a href="index.html"><img src="./Gifs&Icons/YM.png"style="height: 35px;" /></a>
-        <input class="menu-btn" type="checkbox" id="menu-btn" />
-        <label class="menu-icon" for="menu-btn"><span class="navicon"></span></label>
-        <ul class="menu">
-          <li><a href="index.html">Work</a></li>
-          <li><a class="active" href="about.html">About Me</a></li>
-          <li><a href="YM_Resume.pdf" target="_blank">Resume↗</a></li>
-        </ul>
-      </div>
+    
 
     <div class="section" style="background-color: #f4e7f2;">
         <div class="columns mx-6 is-vcentered ">
@@ -109,6 +113,7 @@
         </div>
     </div>
 
+<script id="topnav-js">(function(){var n=document.querySelector('.topnav');if(!n)return;var y=window.scrollY;window.addEventListener('scroll',function(){var c=window.scrollY;if(window.innerWidth<900&&c>y&&c>120)n.classList.add('tn-hide');else n.classList.remove('tn-hide');y=c;},{passive:true});})();</script>
 </body>
 
 </html>
