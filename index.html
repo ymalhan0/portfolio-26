@@ -184,6 +184,31 @@ html{scroll-behavior:smooth}
   .pqrow{flex-direction:column;align-items:flex-start;gap:8px}
 }
 
+/* ===== clean left panel (no binder paper, no handwriting) ===== */
+.left{filter:none!important;background:#FBEAF0;display:flex}
+.panel{position:relative;display:flex;flex-direction:column;width:100%;height:100%;box-sizing:border-box;padding:clamp(40px,7vh,88px) clamp(36px,4.4vw,80px) clamp(28px,4vh,44px)}
+.panel .grow{flex:1 1 0}
+.panel .lines{max-width:560px}
+.lbl{margin:0;font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#A23A67}
+.workrow{display:flex;align-items:center;gap:14px;margin-top:calc(var(--lh)*0.7)}
+.workcue{display:inline-flex;align-items:center;gap:8px;font-size:15px!important}
+.grund-art{display:block;flex:none;width:clamp(96px,7.5vw,128px);height:auto;margin-left:-6px}
+.title{top:0!important;font-size:clamp(32px,3.1vw,46px)!important;line-height:1.18!important}
+.facts{height:auto!important;margin:calc(var(--lh)*1.1) 0 calc(var(--lh)*1.1)!important;gap:clamp(28px,3vw,48px)!important;align-items:flex-start!important}
+.facts dl{flex-direction:row!important;flex-wrap:wrap;gap:16px clamp(28px,3vw,48px)}
+.facts dl>div{gap:6px}
+.facts dt{font-family:Inter,system-ui,sans-serif!important;font-size:13px!important;font-weight:600!important;letter-spacing:0.06em;text-transform:uppercase;color:#A23A67!important;line-height:1.3!important}
+.facts dd{font-size:clamp(15px,1.25vw,18px)!important;line-height:1.4!important}
+.pills{height:auto!important}
+.links{margin-top:var(--lh)!important}
+.polaroid .pname,.tagrow .badge{font-size:14px!important}
+.foot-note{font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#A23A67}
+@media (max-width: 899px){
+  .left{height:auto}
+  .panel{padding:48px 24px 32px}
+  .panel .grow{flex:none;height:0}
+}
+
 /* keep the scribbled arrow above the scrolling work */
 @media (min-width: 900px){.layout>.left{z-index:6!important}}
 </style>
@@ -194,34 +219,23 @@ html{scroll-behavior:smooth}
 
     <!-- LEFT: torn binder paper, fixed and always above the fold -->
     <aside class="left">
-      <div class="fringe" aria-hidden="true"></div>
-      <div class="binder">
-        <span class="hole" style="top: 14%" aria-hidden="true"></span>
-        <span class="hole" style="top: 50%" aria-hidden="true"></span>
-        <span class="hole" style="top: 86%" aria-hidden="true"></span>
-
+      <div class="panel">
+        <span class="grow" aria-hidden="true"></span>
         <div class="lines">
-          <h1 class="title"><span class="spark" aria-hidden="true"><svg viewBox="0 0 30 30" fill="none" stroke="#E07FA2" stroke-width="3.4" stroke-linecap="round"><path d="M9 19 2 16M13 11 9 3M21 9 24 1"></path></svg></span><span>Hi! I’m <span class="name">Yukti</span>, a product designer simplifying</span> <span class="hl">complex workflows<svg aria-hidden="true" viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 12 C 60 5, 140 15, 296 8" stroke="#F6C6D5" stroke-width="9" stroke-linecap="round" fill="none"></path></svg></span><span>, increasingly with</span> <span style="white-space: nowrap"><span class="hl">AI in the loop<svg aria-hidden="true" viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 12 C 60 5, 140 15, 296 8" stroke="#F6C6D5" stroke-width="9" stroke-linecap="round" fill="none"></path></svg></span> <span class="flower" aria-hidden="true">✿</span></span></h1>
+          <h1 class="title"><span>Hi! I’m <span class="name">Yukti</span>, a product designer simplifying</span> <span class="hl">complex workflows<svg aria-hidden="true" viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 12 C 60 5, 140 15, 296 8" stroke="#F6C6D5" stroke-width="9" stroke-linecap="round" fill="none"></path></svg></span><span>, increasingly with</span> <span style="white-space: nowrap"><span class="hl">AI in the loop<svg aria-hidden="true" viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 12 C 60 5, 140 15, 296 8" stroke="#F6C6D5" stroke-width="9" stroke-linecap="round" fill="none"></path></svg></span> <span class="flower" aria-hidden="true">✿</span></span></h1>
           <div class="facts">
-            <figure class="sticker">
-              <div class="sticker-disc"><img src="assets/img/grund-portrait.webp" alt="Illustrated portrait of Grund the cat"></div>
-              <figcaption>Grund, my design assistant</figcaption>
-            </figure>
             <dl>
-              <div><div style="box-sizing: border-box; display: flex; flex-direction: column; gap: normal; justify-content: normal; align-items: normal"><dt>currently</dt><dd>UX Designer II at Oracle</dd></div></div>
-              <div><div style="box-sizing: border-box; display: flex; flex-direction: column; gap: normal; justify-content: normal; align-items: normal"><dt>i design for</dt><dd>B2B &amp; enterprise tools</dd></div></div>
-              <div></div>
+              <div><dt>Currently</dt><dd>UX Designer II at Oracle</dd></div>
+              <div><dt>I design for</dt><dd>B2B &amp; enterprise tools</dd></div>
             </dl>
           </div>
-
           <div class="pills">
-            <a class="pill about" href="about.html" style="background: #F6D6E1; color: #7D2550">About me</a>
-            <a class="pill cta" href="assets/YM_Resume.pdf" target="_blank" rel="noopener" style="background: #A23A67; color: #FFFFFF">View my resume <span aria-hidden="true">↗</span></a>
+            <a class="pill about" href="about.html" style="background: #F6D6E1; color: #7D2550">About Me</a>
+            <a class="pill cta" href="assets/YM_Resume.pdf" target="_blank" rel="noopener" style="background: #A23A67; color: #FFFFFF">Resume <span aria-hidden="true">↗</span></a>
           </div>
+          <div class="workrow"><img class="grund-art" src="assets/img/grund-cutout.webp" alt="Illustration of Yukti's cat Grund"><p class="workcue lbl">Check out my work <span aria-hidden="true">→</span></p></div>
         </div>
-
-        <span class="spacer" aria-hidden="true"></span>
-
+        <span class="grow" aria-hidden="true"></span>
         <p class="ln links">
           <a href="https://www.linkedin.com/in/yukti-malhan/">LinkedIn</a>
           <a href="https://medium.com/@yuktimalhan">Medium</a>
@@ -229,9 +243,6 @@ html{scroll-behavior:smooth}
           <a href="mailto:yuktimalhan@gmail.com">Email</a>
         </p>
       </div>
-
-      <!-- scribbled pointer to the work -->
-      <a class="scribble" href="#work" style="right: -15px; top: 38px; position: absolute"><span>check out my work!&nbsp;</span><svg width="64" height="34" viewBox="0 0 64 34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="z-index: 1; width: 48px"><path d="M2 8C14 2 22 14 14 18C7 21 8 9 20 10C34 11 44 24 60 24"></path><path d="M52 17l8 7-9 5"></path></svg></a>
     </aside>
 
     <!-- RIGHT: work, one big mounted image per project -->
@@ -286,7 +297,7 @@ html{scroll-behavior:smooth}
 
       <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding-top: 22px; border-top: 1px dashed #E3C7D1; font-size: 15px; color: #5A4950">
         <p style="margin: 0">Check out my&nbsp;<a href="https://medium.com/@yuktimalhan" style="font-weight: 500">Medium ↗</a>&nbsp;for more work!</p>
-        <p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: Caveat, cursive; font-size: 21px; font-weight: 700; color: #A23A67">thanks for stopping by!</span><span style="color: #8A7480">© 2026</span></p>
+        <p style="margin: 0; display: flex; align-items: center; gap: 10px"><span class="foot-note">Thanks for stopping by!</span><span style="color: #8A7480">© 2026</span></p>
       </div>
     </main>
   </div>
