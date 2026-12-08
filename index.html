@@ -214,7 +214,12 @@ html{scroll-behavior:smooth}
 /* keep the scribbled arrow above the scrolling work */
 @media (min-width: 900px){.layout>.left{z-index:6!important}}
 </style>
+<script defer="" src="assets/gate.js"></script>
+<style id="home-desk">@media (min-width: 900px){.grund-art{width:clamp(140px,11vw,190px)!important}.facts dt{font-size:15px!important}}</style>
 <style id="m-css">
+body{background:#F5F5F5!important}
+.paper{background:#F5F5F5!important}
+.m-bar .m-name{font-family:'Bricolage Grotesque',Inter,sans-serif!important;font-weight:600!important;letter-spacing:-0.01em}
 .m-bar,.m-toc,.m-glance,.m-steps,.m-top,.m-only{display:none}
 .m-more>summary{display:none}
 @media (max-width: 899px){
@@ -260,16 +265,15 @@ main#work{padding:28px 16px 32px!important;gap:24px!important}
 .polaroid .pcap{padding:16px 18px 18px!important}
 .tagrow{top:12px!important;left:12px!important}
 
+.m-bar{background:#F5F5F5!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .links{display:none!important}
 .scrollcue{display:none!important}
 .m-desk-arrow{display:none!important}
 .m-only{display:inline}
 }
 </style>
-<script src="assets/gate.js" defer></script>
-<style id="home-desk">@media (min-width: 900px){.grund-art{width:clamp(140px,11vw,190px)!important}.facts dt{font-size:15px!important}}</style>
 </head>
-<body><header class="m-bar"><a class="m-name" href="index.html">Yukti Malhan</a><details class="m-menu"><summary aria-label="Menu"><span aria-hidden="true" class="m-burger"><i></i><i></i><i></i></span></summary><nav aria-label="Site" class="m-menu-panel"><a href="index.html">All Work</a><a href="about.html">About</a><a href="assets/YM_Resume.pdf" rel="noopener" target="_blank">Resume <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a></nav></details></header>
+<body><header class="m-bar"><a class="m-name" href="index.html">Yukti Malhan</a><details class="m-menu"><summary aria-label="Menu"><span aria-hidden="true" class="m-burger"><i></i><i></i><i></i></span></summary><nav aria-label="Site" class="m-menu-panel"><a href="index.html">All Work</a><a href="about.html">About</a><a href="assets/YM_Resume.pdf" rel="noopener" target="_blank">Résumé <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a></nav></details></header>
 <div class="paper" style="font-family: Inter, system-ui, sans-serif; color: #2B2126; min-height: 100vh">
 <div class="layout">
 <!-- LEFT: torn binder paper, fixed and always above the fold -->
@@ -286,7 +290,7 @@ main#work{padding:28px 16px 32px!important;gap:24px!important}
 </div>
 <div class="pills">
 <a class="pill about" href="about.html" style="background: #F6D6E1; color: #7D2550">About Me</a>
-<a class="pill cta" href="assets/YM_Resume.pdf" rel="noopener" style="background: #A23A67; color: #FFFFFF" target="_blank">Resume <span aria-hidden="true">↗</span></a>
+<a class="pill cta" href="assets/YM_Resume.pdf" rel="noopener" style="background: #A23A67; color: #FFFFFF" target="_blank">Résumé <span aria-hidden="true">↗</span></a>
 </div>
 <div class="workrow"><img alt="Illustration of Yukti's cat Grund" class="grund-art" src="assets/img/grund-cutout.webp"/><p class="workcue lbl">Check out my work <span aria-hidden="true" class="m-desk-arrow">→</span><span aria-hidden="true" class="m-only">↓</span></p></div>
 </div>
@@ -309,7 +313,7 @@ main#work{padding:28px 16px 32px!important;gap:24px!important}
 <div class="shot" style="width: min(94%, calc((100cqh - 64px) * 1.852)); max-width: 100%; margin-top: 36px"><img alt="Laptop showing a low-fidelity version of the Riverside inspection plan screen" src="assets/img/card-compliance-laptop.webp" style="box-shadow: none; border-radius: 0; filter: drop-shadow(0 24px 30px rgba(0,0,0,0.35))"/></div>
 </div>
 <div class="pcap">
-<p class="pname"><span><span role="img" aria-label="Password protected">🔒</span> Utility Regulatory Compliance</span></p>
+<p class="pname"><span><span aria-label="Password protected" role="img">🔒</span> Utility Regulatory Compliance</span></p>
 <div class="pqrow"><p class="pq" style="position: static">How do utilities stay up to code, while navigating disruptions and deadlines?</p></div>
 </div>
 </a>
@@ -356,7 +360,7 @@ function sync(){document.querySelectorAll('details.m-more').forEach(function(d){
 document.querySelectorAll('details.m-more').forEach(function(d){d.querySelector('summary').addEventListener('click',function(){d.dataset.touched='1'})});
 sync();mq.addEventListener('change',sync);
 document.addEventListener('click',function(e){var m=document.querySelector('.m-menu[open]');if(m&&!m.contains(e.target))m.open=false;});
-var toc=document.querySelector('.m-toc');if(!toc)return;
+var toc=document.querySelector('.m-dots-wrap');if(!toc)return;
 var items=JSON.parse(toc.dataset.items);var secs=items.map(function(x){return document.getElementById(x[1])});
 function draw(on){toc.querySelector('.m-dots').innerHTML=items.map(function(x,i){return i<on?'<span class="m-dot done"></span>':i==on?'<span class="m-cur"><span class="m-dot now"></span>'+x[0]+'</span>':'<span class="m-dot"></span>'}).join('');toc.setAttribute('aria-label','Section '+(on+1)+' of '+items.length+': '+items[on][0]);}
 var last=-1;function spy(){if(!mq.matches)return;var on=0;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<130)on=i});if(on!==last){last=on;draw(on)}}

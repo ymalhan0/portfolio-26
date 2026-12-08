@@ -25,6 +25,7 @@
 </style>
 <style id="tn-extra">body{padding-top:76px}</style>
 <style id="m-css">
+.m-bar .m-name{font-family:'Bricolage Grotesque',Inter,sans-serif!important;font-weight:600!important;letter-spacing:-0.01em}
 .m-bar,.m-toc,.m-glance,.m-steps,.m-top,.m-only{display:none}
 .m-more>summary{display:none}
 @media (max-width: 899px){
@@ -49,11 +50,13 @@ html,body{overflow-x:clip}
 
 .topnav{display:none!important}
 body{padding-top:0!important}
+.m-bar{background:#FFFFFF!important}
 }
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&amp;display=swap" rel="stylesheet" id="m-font"/>
 </head>
-<body><header class="m-bar"><a class="m-name" href="index.html">Yukti Malhan</a><details class="m-menu"><summary aria-label="Menu"><span aria-hidden="true" class="m-burger"><i></i><i></i><i></i></span></summary><nav aria-label="Site" class="m-menu-panel"><a href="index.html">All Work</a><a href="about.html">About</a><a href="assets/YM_Resume.pdf" rel="noopener" target="_blank">Resume <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a></nav></details></header>
-<nav aria-label="Site" class="topnav"><a href="index.html">All Work</a><a aria-current="page" href="about.html">About</a><a href="assets/YM_Resume.pdf" rel="noopener" target="_blank">Resume <span aria-hidden="true" class="ext">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true" class="ext">↗</span></a></nav>
+<body><header class="m-bar"><a class="m-name" href="index.html">Yukti Malhan</a><details class="m-menu"><summary aria-label="Menu"><span aria-hidden="true" class="m-burger"><i></i><i></i><i></i></span></summary><nav aria-label="Site" class="m-menu-panel"><a href="index.html">All Work</a><a href="about.html">About</a><a href="assets/YM_Resume.pdf" rel="noopener" target="_blank">Résumé <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a></nav></details></header>
+<nav aria-label="Site" class="topnav"><a href="index.html">All Work</a><a aria-current="page" href="about.html">About</a><a href="assets/YM_Resume.pdf" rel="noopener" target="_blank">Résumé <span aria-hidden="true" class="ext">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true" class="ext">↗</span></a></nav>
 <!-- Page Header -->
 <div class="section" style="background-color: #f4e7f2;">
 <div class="columns mx-6 is-vcentered">
@@ -125,7 +128,7 @@ function sync(){document.querySelectorAll('details.m-more').forEach(function(d){
 document.querySelectorAll('details.m-more').forEach(function(d){d.querySelector('summary').addEventListener('click',function(){d.dataset.touched='1'})});
 sync();mq.addEventListener('change',sync);
 document.addEventListener('click',function(e){var m=document.querySelector('.m-menu[open]');if(m&&!m.contains(e.target))m.open=false;});
-var toc=document.querySelector('.m-toc');if(!toc)return;
+var toc=document.querySelector('.m-dots-wrap');if(!toc)return;
 var items=JSON.parse(toc.dataset.items);var secs=items.map(function(x){return document.getElementById(x[1])});
 function draw(on){toc.querySelector('.m-dots').innerHTML=items.map(function(x,i){return i<on?'<span class="m-dot done"></span>':i==on?'<span class="m-cur"><span class="m-dot now"></span>'+x[0]+'</span>':'<span class="m-dot"></span>'}).join('');toc.setAttribute('aria-label','Section '+(on+1)+' of '+items.length+': '+items[on][0]);}
 var last=-1;function spy(){if(!mq.matches)return;var on=0;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<130)on=i});if(on!==last){last=on;draw(on)}}
