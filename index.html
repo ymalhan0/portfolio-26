@@ -1,16 +1,17 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta name="robots" content="noindex, nofollow, noarchive">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta content="noindex, nofollow, noarchive" name="robots"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Yukti Malhan · Product Designer</title>
-<meta name="description" content="Product designer simplifying complex workflows, increasingly with AI in the loop.">
-<meta property="og:title" content="Yukti Malhan · Product Designer">
-<meta property="og:description" content="Product designer simplifying complex workflows, increasingly with AI in the loop.">
-<link rel="icon" href="assets/img/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500&amp;family=Inter:wght@400;500;600&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+<meta content="Product designer simplifying complex workflows, increasingly with AI in the loop." name="description"/>
+<meta content="Yukti Malhan · Product Designer" property="og:title"/>
+<meta content="Product designer simplifying complex workflows, increasingly with AI in the loop." property="og:description"/>
+<link href="assets/img/favicon.png" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500&amp;family=Inter:wght@400;500;600&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet"/>
 <style>
 body{margin:0;background:#FBF7F1}
 a{color:#A23A67}
@@ -213,95 +214,152 @@ html{scroll-behavior:smooth}
 /* keep the scribbled arrow above the scrolling work */
 @media (min-width: 900px){.layout>.left{z-index:6!important}}
 </style>
+<style id="m-css">
+.m-bar,.m-toc,.m-glance,.m-steps,.m-top,.m-only{display:none}
+.m-more>summary{display:none}
+@media (max-width: 899px){
+
+/* ===== mobile version ===== */
+html,body{overflow-x:clip}
+.m-bar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 8px 0 20px;box-sizing:border-box;background:rgba(255,255,255,0.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #ECECEF;font-family:Inter,system-ui,sans-serif}
+.m-bar .m-name{font-size:16px;font-weight:600;letter-spacing:-0.01em;color:#1C1C24;text-decoration:none;white-space:nowrap}
+.m-menu{position:static}
+.m-menu > summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px}
+.m-menu > summary::-webkit-details-marker{display:none}
+.m-menu[open] > summary{background:#F0F0F3}
+.m-burger{display:flex;flex-direction:column;gap:4px;width:20px}
+.m-burger i{display:block;height:2px;border-radius:2px;background:#1C1C24;transition:transform .2s ease,opacity .2s ease}
+.m-menu[open] .m-burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.m-menu[open] .m-burger i:nth-child(2){opacity:0}
+.m-menu[open] .m-burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.m-menu-panel{position:absolute;left:0;right:0;top:56px;display:flex;flex-direction:column;padding:8px 12px 14px;background:#FFFFFF;border-bottom:1px solid #ECECEF;box-shadow:0 18px 30px -18px rgba(0,0,0,0.25)}
+.m-menu-panel a{display:flex;align-items:center;gap:6px;height:48px;padding:0 8px;border-radius:10px;font-size:17px;font-weight:500;color:#1C1C24;text-decoration:none}
+.m-menu-panel a + a{border-top:1px solid #F2F2F4}
+.m-menu-panel a span{font-size:14px;color:#8A8A94}
+
+/* mobile home */
+.layout{grid-template-columns:minmax(0,1fr)!important}
+.left{position:relative!important;height:auto!important;top:auto!important}
+.panel{padding:28px 20px 28px!important}
+.panel .grow{display:none}
+.title{font-size:21px!important;line-height:1.25!important;text-align:center}
+.panel .lines{align-items:center!important;text-align:center!important;margin:0 auto}
+.facts{justify-content:center;width:100%}
+.facts dl{justify-content:center;text-align:center}
+.facts dl>div{align-items:center}
+.pills{justify-content:center!important}
+.workrow{justify-content:center}
+.panel{padding:40px 20px 36px!important}
+.facts dl{gap:14px 24px!important}
+.grund-art{width:84px!important}
+.workrow{margin-top:20px!important}
+main#work{padding:28px 16px 32px!important;gap:24px!important}
+.polaroid{transform:none!important;height:auto!important;min-height:0!important;box-shadow:0 1px 2px rgba(70,40,50,0.10),0 8px 20px -10px rgba(70,40,50,0.25)!important}
+.polaroid .photo{flex:none!important;aspect-ratio:4/3;min-height:0!important}
+.polaroid .pq{font-size:16px!important}
+.polaroid .pcap{padding:16px 18px 18px!important}
+.tagrow{top:12px!important;left:12px!important}
+
+.links{display:none!important}
+.scrollcue{display:none!important}
+.m-desk-arrow{display:none!important}
+.m-only{display:inline}
+}
+</style>
 </head>
-<body>
+<body><header class="m-bar"><a class="m-name" href="index.html">Yukti Malhan</a><details class="m-menu"><summary aria-label="Menu"><span aria-hidden="true" class="m-burger"><i></i><i></i><i></i></span></summary><nav aria-label="Site" class="m-menu-panel"><a href="index.html">All Work</a><a href="about.html">About</a><a href="assets/YM_Resume.pdf" rel="noopener" target="_blank">Resume <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a></nav></details></header>
 <div class="paper" style="font-family: Inter, system-ui, sans-serif; color: #2B2126; min-height: 100vh">
-  <div class="layout">
-
-    <!-- LEFT: torn binder paper, fixed and always above the fold -->
-    <aside class="left">
-      <div class="panel">
-        <span class="grow" aria-hidden="true"></span>
-        <div class="lines">
-          <h1 class="title"><span>Hi! I’m <span class="name">Yukti</span>, a product designer simplifying</span> <span class="hl">complex workflows<svg aria-hidden="true" viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 12 C 60 5, 140 15, 296 8" stroke="#F6C6D5" stroke-width="9" stroke-linecap="round" fill="none"></path></svg></span><span>, increasingly with</span> <span style="white-space: nowrap"><span class="hl">AI in the loop<svg aria-hidden="true" viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 12 C 60 5, 140 15, 296 8" stroke="#F6C6D5" stroke-width="9" stroke-linecap="round" fill="none"></path></svg></span> <span class="flower" aria-hidden="true">✿</span></span></h1>
-          <div class="facts">
-            <dl>
-              <div><dt>Currently</dt><dd>UX Designer II at Oracle</dd></div>
-              <div><dt>I design for</dt><dd>B2B &amp; enterprise tools</dd></div>
-            </dl>
-          </div>
-          <div class="pills">
-            <a class="pill about" href="about.html" style="background: #F6D6E1; color: #7D2550">About Me</a>
-            <a class="pill cta" href="assets/YM_Resume.pdf" target="_blank" rel="noopener" style="background: #A23A67; color: #FFFFFF">Resume <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="workrow"><img class="grund-art" src="assets/img/grund-cutout.webp" alt="Illustration of Yukti's cat Grund"><p class="workcue lbl">Check out my work <span aria-hidden="true">→</span></p></div>
-        </div>
-        <span class="grow" aria-hidden="true"></span>
-        <p class="ln links">
-          <a href="https://www.linkedin.com/in/yukti-malhan/">LinkedIn</a>
-          <a href="https://medium.com/@yuktimalhan">Medium</a>
-          <a href="https://github.com/ymalhan0">GitHub</a>
-          <a href="mailto:yuktimalhan@gmail.com">Email</a>
-        </p>
-      </div>
-    </aside>
-
-    <!-- RIGHT: work, one big mounted image per project -->
-    <a class="scrollcue cue-c1" href="#work-2" aria-label="Scroll to the next project">More projects <svg width="14" height="16" viewBox="0 0 14 16" fill="none" stroke="#A23A67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 1v13M1 8l6 6 6-6"></path></svg></a>
-    <a class="scrollcue cue-c2" href="#work-3" aria-label="Scroll to the next project">More projects <svg width="14" height="16" viewBox="0 0 14 16" fill="none" stroke="#A23A67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 1v13M1 8l6 6 6-6"></path></svg></a>
-    <a class="scrollcue cue-c3" href="#work-4" aria-label="Scroll to the next project">More projects <svg width="14" height="16" viewBox="0 0 14 16" fill="none" stroke="#A23A67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 1v13M1 8l6 6 6-6"></path></svg></a>
-    <main id="work" aria-label="Selected work" style="padding: clamp(28px, 5.5vh, 56px) clamp(20px, 3vw, 48px) 48px clamp(10px, 1.6vw, 24px); display: flex; flex-direction: column; gap: clamp(36px, 6vh, 64px)">
-
-      <a href="compliance.html" id="work-1" class="work polaroid" style="--r: -0.7deg; view-timeline-name: --c1">
-        <div class="photo" style="background: #0E3445 url(assets/img/card-compliance-bg.webp) center / cover no-repeat">
-          <div class="tagrow" aria-hidden="true" style="z-index: 3"><span class="badge">Oracle · 2026 · In Development</span></div>
-          <div class="shot" style="width: min(94%, calc((100cqh - 64px) * 1.852)); max-width: 100%; margin-top: 36px"><img src="assets/img/card-compliance-laptop.webp" style="box-shadow: none; border-radius: 0; filter: drop-shadow(0 24px 30px rgba(0,0,0,0.35))" alt="Laptop showing a low-fidelity version of the Riverside inspection plan screen"></div>
-        </div>
-        <div class="pcap">
-          <p class="pname">Utility Regulatory Compliance</p>
-          <div class="pqrow"><p class="pq" style="position: static">How do utilities stay up to code, while navigating disruptions and deadlines?</p></div>
-        </div>
-      </a>
-
-      <a href="Billing.html" id="work-2" class="work polaroid" style="--r: 0.6deg; view-timeline-name: --c2">
-        <div class="photo" style="background: linear-gradient(120deg, #FFE5B8 0%, #FFEFC6 45%, #FFF8D2 100%)">
-          <div class="tagrow" aria-hidden="true" style="z-index: 3"><span class="badge">Oracle · 2023 · Concept</span></div>
-          <div class="shot" style="width: min(94%, calc((100cqh - 64px) * 1.718)); max-width: 100%; margin-top: 36px"><img src="assets/img/card-billing-laptop.webp" style="box-shadow: none; border-radius: 0; filter: drop-shadow(0 22px 26px rgba(120,80,20,0.22))" alt="Laptop showing the final CX4U Billing tab: billing history chart and billing highlights"></div>
-        </div>
-        <div class="pcap">
-          <p class="pname">CX4U Billing</p>
-          <div class="pqrow"><p class="pq">How can call-center representatives answer&nbsp;<span style="letter-spacing: -0.276px">“Why is my bill higher?”</span>, while the customer is still on the line?</p></div>
-        </div>
-      </a>
-
-      <a href="Bundling.html" id="work-3" class="work polaroid" style="--r: -0.5deg; view-timeline-name: --c3">
-        <div class="photo" style="background: linear-gradient(160deg, #93C6E7 0%, #74AADD 45%, #4A86CC 80%, #3A76C4 100%)">
-          <div class="tagrow" aria-hidden="true" style="z-index: 3"><span class="badge">Pattern · 2022 · Shipped</span></div>
-          <div class="shot" style="width: min(90%, calc((100cqh - 64px) * 1.518)); max-width: 100%; margin-top: 36px"><img src="assets/img/card-bundling-screen.webp" alt="Bundling 2.0 project: resolving a bundle with 4 components to review" style="width: 100%; height: auto; border-radius: 3px; box-shadow: none; filter: drop-shadow(0 18px 26px rgba(20,40,110,0.30))"></div>
-        </div>
-        <div class="pcap">
-          <p class="pname">Bundling 2.0</p>
-          <div class="pqrow"><p class="pq">How can warehouse workers resolve inventory issues when only parts of a product bundle are affected?</p></div>
-        </div>
-      </a>
-
-      <a href="Support.html" id="work-4" class="work polaroid" style="--r: 0.7deg; view-timeline-name: --c4">
-        <div class="photo" style="background: linear-gradient(135deg, #F3DCC6 0%, #F7B3A0 40%, #EC8C95 72%, #DC6A83 100%)">
-          <div class="tagrow" aria-hidden="true" style="z-index: 3"><span class="badge">Pattern · 2022 · Shipped</span></div>
-          <div class="shot" style="width: min(90%, calc((100cqh - 64px) * 1.67)); max-width: 100%; margin-top: 36px"><img src="assets/img/card-support-screen.webp" alt="Support Revamp project: help center user guides with a Looking for something else support form" style="width: 100%; height: auto; border-radius: 3px; box-shadow: none; filter: drop-shadow(0 18px 26px rgba(120,40,60,0.28))"></div>
-        </div>
-        <div class="pcap">
-          <p class="pname">Support Revamp</p>
-          <div class="pqrow"><p class="pq">How can brand managers be best supported in learning and navigating an ecommerce solution?</p></div>
-        </div>
-      </a>
-
-      <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding-top: 22px; border-top: 1px dashed #E3C7D1; font-size: 15px; color: #5A4950">
-        <p style="margin: 0">Check out my&nbsp;<a href="https://medium.com/@yuktimalhan" style="font-weight: 500">Medium ↗</a>&nbsp;for more work!</p>
-        <p style="margin: 0; display: flex; align-items: center; gap: 10px"><span class="foot-note">Thanks for stopping by!</span><span style="color: #8A7480">© 2026</span></p>
-      </div>
-    </main>
-  </div>
+<div class="layout">
+<!-- LEFT: torn binder paper, fixed and always above the fold -->
+<aside class="left">
+<div class="panel">
+<span aria-hidden="true" class="grow"></span>
+<div class="lines">
+<h1 class="title"><span>Hi! I’m <span class="name">Yukti</span>, a product designer simplifying</span> <span class="hl">complex workflows<svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 300 20"><path d="M4 12 C 60 5, 140 15, 296 8" fill="none" stroke="#F6C6D5" stroke-linecap="round" stroke-width="9"></path></svg></span><span>, increasingly with</span> <span style="white-space: nowrap"><span class="hl">AI in the loop<svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 300 20"><path d="M4 12 C 60 5, 140 15, 296 8" fill="none" stroke="#F6C6D5" stroke-linecap="round" stroke-width="9"></path></svg></span> <span aria-hidden="true" class="flower">✿</span></span></h1>
+<div class="facts">
+<dl>
+<div><dt>Currently</dt><dd>UX Designer II at Oracle</dd></div>
+<div><dt>I design for</dt><dd>B2B &amp; enterprise tools</dd></div>
+</dl>
 </div>
+<div class="pills">
+<a class="pill about" href="about.html" style="background: #F6D6E1; color: #7D2550">About Me</a>
+<a class="pill cta" href="assets/YM_Resume.pdf" rel="noopener" style="background: #A23A67; color: #FFFFFF" target="_blank">Resume <span aria-hidden="true">↗</span></a>
+</div>
+<div class="workrow"><img alt="Illustration of Yukti's cat Grund" class="grund-art" src="assets/img/grund-cutout.webp"/><p class="workcue lbl">Check out my work <span aria-hidden="true" class="m-desk-arrow">→</span><span aria-hidden="true" class="m-only">↓</span></p></div>
+</div>
+<span aria-hidden="true" class="grow"></span>
+<p class="ln links">
+<a href="https://www.linkedin.com/in/yukti-malhan/">LinkedIn</a>
+<a href="https://medium.com/@yuktimalhan">Medium</a>
+<a href="https://github.com/ymalhan0">GitHub</a>
+<a href="mailto:yuktimalhan@gmail.com">Email</a>
+</p>
+</div>
+</aside>
+<!-- RIGHT: work, one big mounted image per project -->
+<a aria-label="Scroll to the next project" class="scrollcue cue-c1" href="#work-2">More projects <svg aria-hidden="true" fill="none" height="16" stroke="#A23A67" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 14 16" width="14"><path d="M7 1v13M1 8l6 6 6-6"></path></svg></a>
+<a aria-label="Scroll to the next project" class="scrollcue cue-c2" href="#work-3">More projects <svg aria-hidden="true" fill="none" height="16" stroke="#A23A67" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 14 16" width="14"><path d="M7 1v13M1 8l6 6 6-6"></path></svg></a>
+<a aria-label="Scroll to the next project" class="scrollcue cue-c3" href="#work-4">More projects <svg aria-hidden="true" fill="none" height="16" stroke="#A23A67" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 14 16" width="14"><path d="M7 1v13M1 8l6 6 6-6"></path></svg></a>
+<main aria-label="Selected work" id="work" style="padding: clamp(28px, 5.5vh, 56px) clamp(20px, 3vw, 48px) 48px clamp(10px, 1.6vw, 24px); display: flex; flex-direction: column; gap: clamp(36px, 6vh, 64px)">
+<a class="work polaroid" href="compliance.html" id="work-1" style="--r: -0.7deg; view-timeline-name: --c1">
+<div class="photo" style="background: #0E3445 url(assets/img/card-compliance-bg.webp) center / cover no-repeat">
+<div aria-hidden="true" class="tagrow" style="z-index: 3"><span class="badge">Oracle · 2026 · In Development</span></div>
+<div class="shot" style="width: min(94%, calc((100cqh - 64px) * 1.852)); max-width: 100%; margin-top: 36px"><img alt="Laptop showing a low-fidelity version of the Riverside inspection plan screen" src="assets/img/card-compliance-laptop.webp" style="box-shadow: none; border-radius: 0; filter: drop-shadow(0 24px 30px rgba(0,0,0,0.35))"/></div>
+</div>
+<div class="pcap">
+<p class="pname">Utility Regulatory Compliance</p>
+<div class="pqrow"><p class="pq" style="position: static">How do utilities stay up to code, while navigating disruptions and deadlines?</p></div>
+</div>
+</a>
+<a class="work polaroid" href="Billing.html" id="work-2" style="--r: 0.6deg; view-timeline-name: --c2">
+<div class="photo" style="background: linear-gradient(120deg, #FFE5B8 0%, #FFEFC6 45%, #FFF8D2 100%)">
+<div aria-hidden="true" class="tagrow" style="z-index: 3"><span class="badge">Oracle · 2023 · Concept</span></div>
+<div class="shot" style="width: min(94%, calc((100cqh - 64px) * 1.718)); max-width: 100%; margin-top: 36px"><img alt="Laptop showing the final CX4U Billing tab: billing history chart and billing highlights" src="assets/img/card-billing-laptop.webp" style="box-shadow: none; border-radius: 0; filter: drop-shadow(0 22px 26px rgba(120,80,20,0.22))"/></div>
+</div>
+<div class="pcap">
+<p class="pname">CX4U Billing</p>
+<div class="pqrow"><p class="pq">How can call-center representatives answer <span style="letter-spacing: -0.276px">“Why is my bill higher?”</span>, while the customer is still on the line?</p></div>
+</div>
+</a>
+<a class="work polaroid" href="Bundling.html" id="work-3" style="--r: -0.5deg; view-timeline-name: --c3">
+<div class="photo" style="background: linear-gradient(160deg, #93C6E7 0%, #74AADD 45%, #4A86CC 80%, #3A76C4 100%)">
+<div aria-hidden="true" class="tagrow" style="z-index: 3"><span class="badge">Pattern · 2022 · Shipped</span></div>
+<div class="shot" style="width: min(90%, calc((100cqh - 64px) * 1.518)); max-width: 100%; margin-top: 36px"><img alt="Bundling 2.0 project: resolving a bundle with 4 components to review" src="assets/img/card-bundling-screen.webp" style="width: 100%; height: auto; border-radius: 3px; box-shadow: none; filter: drop-shadow(0 18px 26px rgba(20,40,110,0.30))"/></div>
+</div>
+<div class="pcap">
+<p class="pname">Bundling 2.0</p>
+<div class="pqrow"><p class="pq">How can warehouse workers resolve inventory issues when only parts of a product bundle are affected?</p></div>
+</div>
+</a>
+<a class="work polaroid" href="Support.html" id="work-4" style="--r: 0.7deg; view-timeline-name: --c4">
+<div class="photo" style="background: linear-gradient(135deg, #F3DCC6 0%, #F7B3A0 40%, #EC8C95 72%, #DC6A83 100%)">
+<div aria-hidden="true" class="tagrow" style="z-index: 3"><span class="badge">Pattern · 2022 · Shipped</span></div>
+<div class="shot" style="width: min(90%, calc((100cqh - 64px) * 1.67)); max-width: 100%; margin-top: 36px"><img alt="Support Revamp project: help center user guides with a Looking for something else support form" src="assets/img/card-support-screen.webp" style="width: 100%; height: auto; border-radius: 3px; box-shadow: none; filter: drop-shadow(0 18px 26px rgba(120,40,60,0.28))"/></div>
+</div>
+<div class="pcap">
+<p class="pname">Support Revamp</p>
+<div class="pqrow"><p class="pq">How can brand managers be best supported in learning and navigating an ecommerce solution?</p></div>
+</div>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding-top: 22px; border-top: 1px dashed #E3C7D1; font-size: 15px; color: #5A4950">
+<p style="margin: 0">Check out my <a href="https://medium.com/@yuktimalhan" style="font-weight: 500">Medium ↗</a> for more work!</p>
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span class="foot-note">Thanks for stopping by!</span><span style="color: #8A7480">© 2026</span></p>
+</div>
+</main>
+</div>
+</div>
+<script id="m-js">(function(){
+var mq=window.matchMedia('(max-width: 899px)');
+function sync(){document.querySelectorAll('details.m-more').forEach(function(d){if(!mq.matches){d.open=true}else if(!d.dataset.touched){d.open=false}})}
+document.querySelectorAll('details.m-more').forEach(function(d){d.querySelector('summary').addEventListener('click',function(){d.dataset.touched='1'})});
+sync();mq.addEventListener('change',sync);
+document.addEventListener('click',function(e){var m=document.querySelector('.m-menu[open]');if(m&&!m.contains(e.target))m.open=false;});
+var toc=document.querySelector('.m-toc');if(!toc)return;
+var items=JSON.parse(toc.dataset.items);var secs=items.map(function(x){return document.getElementById(x[1])});
+function draw(on){toc.querySelector('.m-dots').innerHTML=items.map(function(x,i){return i<on?'<span class="m-dot done"></span>':i==on?'<span class="m-cur"><span class="m-dot now"></span>'+x[0]+'</span>':'<span class="m-dot"></span>'}).join('');toc.setAttribute('aria-label','Section '+(on+1)+' of '+items.length+': '+items[on][0]);}
+var last=-1;function spy(){if(!mq.matches)return;var on=0;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<130)on=i});if(on!==last){last=on;draw(on)}}
+window.addEventListener('scroll',spy,{passive:true});spy();
+})();</script>
 </body>
 </html>

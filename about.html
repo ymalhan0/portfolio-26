@@ -1,20 +1,16 @@
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-<meta name="robots" content="noindex, nofollow, noarchive">
-
-    <title>Yukti's UX Portfolio</title>
-    <link rel="icon" type="image/png" href="./Gifs&Icons/grundLogo.png" />
-
-    <meta charset="utf-8">
-
-    <link rel="stylesheet" href="./css/Landing.css">
-    <link rel="stylesheet" href="./css/Work.css">
-    <link rel="stylesheet" href="./css/bulma.css" />
-    <link rel="stylesheet" href="https://unpkg.com/bulma@0.9.0/css/bulma.min.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
+<meta content="noindex, nofollow, noarchive" name="robots"/>
+<title>Yukti's UX Portfolio</title>
+<link href="./Gifs&amp;Icons/grundLogo.png" rel="icon" type="image/png"/>
+<meta charset="utf-8"/>
+<link href="./css/Landing.css" rel="stylesheet"/>
+<link href="./css/Work.css" rel="stylesheet"/>
+<link href="./css/bulma.css" rel="stylesheet"/>
+<link href="https://unpkg.com/bulma@0.9.0/css/bulma.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
 <style>img,video{max-width:100%;height:auto}</style>
 <style id="topnav-css">
 .topnav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:900;display:flex;align-items:center;gap:2px;padding:5px;border-radius:999px;background:rgba(236,236,240,0.82);border:1px solid rgba(20,20,30,0.06);box-shadow:0 6px 20px -10px rgba(20,20,30,0.25);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-family:Inter,system-ui,sans-serif;transition:transform .25s ease,opacity .25s ease;box-sizing:border-box;max-width:calc(100vw - 24px)}
@@ -28,30 +24,52 @@
 @media (prefers-reduced-motion: reduce){.topnav{transition:none}}
 </style>
 <style id="tn-extra">body{padding-top:76px}</style>
+<style id="m-css">
+.m-bar,.m-toc,.m-glance,.m-steps,.m-top,.m-only{display:none}
+.m-more>summary{display:none}
+@media (max-width: 899px){
+
+/* ===== mobile version ===== */
+html,body{overflow-x:clip}
+.m-bar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 8px 0 20px;box-sizing:border-box;background:rgba(255,255,255,0.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #ECECEF;font-family:Inter,system-ui,sans-serif}
+.m-bar .m-name{font-size:16px;font-weight:600;letter-spacing:-0.01em;color:#1C1C24;text-decoration:none;white-space:nowrap}
+.m-menu{position:static}
+.m-menu > summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px}
+.m-menu > summary::-webkit-details-marker{display:none}
+.m-menu[open] > summary{background:#F0F0F3}
+.m-burger{display:flex;flex-direction:column;gap:4px;width:20px}
+.m-burger i{display:block;height:2px;border-radius:2px;background:#1C1C24;transition:transform .2s ease,opacity .2s ease}
+.m-menu[open] .m-burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.m-menu[open] .m-burger i:nth-child(2){opacity:0}
+.m-menu[open] .m-burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.m-menu-panel{position:absolute;left:0;right:0;top:56px;display:flex;flex-direction:column;padding:8px 12px 14px;background:#FFFFFF;border-bottom:1px solid #ECECEF;box-shadow:0 18px 30px -18px rgba(0,0,0,0.25)}
+.m-menu-panel a{display:flex;align-items:center;gap:6px;height:48px;padding:0 8px;border-radius:10px;font-size:17px;font-weight:500;color:#1C1C24;text-decoration:none}
+.m-menu-panel a + a{border-top:1px solid #F2F2F4}
+.m-menu-panel a span{font-size:14px;color:#8A8A94}
+
+.topnav{display:none!important}
+body{padding-top:0!important}
+}
+</style>
 </head>
-
-<body>
-<nav class="topnav" aria-label="Site"><a href="index.html">All Work</a><a href="about.html" aria-current="page">About</a><a href="assets/YM_Resume.pdf" target="_blank" rel="noopener">Resume <span class="ext" aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" target="_blank" rel="noopener">LinkedIn <span class="ext" aria-hidden="true">↗</span></a></nav>
-
-    <!-- Page Header -->
-
-    
-
-    <div class="section" style="background-color: #f4e7f2;">
-        <div class="columns mx-6 is-vcentered ">
-            <div class="column is-narrow">
-                <img src="./About/abtPic.webp" width="400px" />
-            </div>
-            <div class="column">
-                <div class="landing_title" style="margin-left: 5vh; margin-right: 0vh;">About Me
+<body><header class="m-bar"><a class="m-name" href="index.html">Yukti Malhan</a><details class="m-menu"><summary aria-label="Menu"><span aria-hidden="true" class="m-burger"><i></i><i></i><i></i></span></summary><nav aria-label="Site" class="m-menu-panel"><a href="index.html">All Work</a><a href="about.html">About</a><a href="assets/YM_Resume.pdf" rel="noopener" target="_blank">Resume <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a></nav></details></header>
+<nav aria-label="Site" class="topnav"><a href="index.html">All Work</a><a aria-current="page" href="about.html">About</a><a href="assets/YM_Resume.pdf" rel="noopener" target="_blank">Resume <span aria-hidden="true" class="ext">↗</span></a><a href="https://www.linkedin.com/in/yukti-malhan/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true" class="ext">↗</span></a></nav>
+<!-- Page Header -->
+<div class="section" style="background-color: #f4e7f2;">
+<div class="columns mx-6 is-vcentered">
+<div class="column is-narrow">
+<img src="./About/abtPic.webp" width="400px"/>
+</div>
+<div class="column">
+<div class="landing_title" style="margin-left: 5vh; margin-right: 0vh;">About Me
                 </div>
-                <div class="normal_text" style="margin-left: 5vh; margin-right: 0vh;">
-                    <br>Hi there! I'm Yukti, a recent graduate with a degree in Computer Science & Cognitive Science
+<div class="normal_text" style="margin-left: 5vh; margin-right: 0vh;">
+<br/>Hi there! I'm Yukti, a recent graduate with a degree in Computer Science &amp; Cognitive Science
                     from the University of California, Santa Cruz. I'm currently a UX designer at Oracle's Energy and
                     Water Global Business Unit, where I'm honing my design skills by crafting intuitive interfaces for
                     enhanced customer experiences.
-                    </br>
-                    <br>
+                    
+                    <br/>
                     I've always been inspired by design as an art form, and combining that passion with technology and a
                     drive to help others naturally led me to the world of UX. Since discovering UX design early in my
                     college career, I've immersed myself in real-world projects. I've served as Co-President at Creative
@@ -59,61 +77,62 @@
                     internships at places like Pattern and Oracle. I thrive in collaborative environments, enjoy
                     creating thoughtful, user-centered designs, and am passionate about developing technology that makes
                     a difference.
-                    </br>
-                    <br>
-                    Let's connect! Feel free to email me at yuktimalhan@gmail.com or reach out on <a
-                        href="https://www.linkedin.com/in/yukti-malhan/" target="_blank">LinkedIn.</a>
-                    </br>
-                </div>
-            </div>
-        </div>
-    </div>
-
-        <div class="big_idea" style="margin-top: 10vh; text-align: center;">&#10024;Personal Interests&#10024;</div>
-        <div class="normal_text">Art has always been a deep passion of mine, serving as a creative outlet where I can
+                    
+                    <br/>
+                    Let's connect! Feel free to email me at yuktimalhan@gmail.com or reach out on <a href="https://www.linkedin.com/in/yukti-malhan/" target="_blank">LinkedIn.</a>
+</div>
+</div>
+</div>
+</div>
+<div class="big_idea" style="margin-top: 10vh; text-align: center;">✨Personal Interests✨</div>
+<div class="normal_text">Art has always been a deep passion of mine, serving as a creative outlet where I can
             fully express myself. My artistic journey began in a rather unconventional way—by painting and sculpting on
             small toys called Littlest Pet Shops. This unique start allowed me to experiment with various mediums, and
             I've since expanded my skills into sculpting, painting, digital art, and most recently, embroidery!</div>
-        <img src="./About/arts.webp" width="800px"
-            style="align-content:center; display: block; margin:auto; margin-top: 5vh;" />
-
-        <div class="normal_text" style="margin-top: 5vh;">Outside of art and design, I spend a lot of my time with the stray cats that have taken
+<img src="./About/arts.webp" style="align-content:center; display: block; margin:auto; margin-top: 5vh;" width="800px"/>
+<div class="normal_text" style="margin-top: 5vh;">Outside of art and design, I spend a lot of my time with the stray cats that have taken
             up residence in my backyard. One cat in particular, Grund, has become especially close to my heart. She has
             a silly and loving personality that's inspired me to feature her throughout my portfolio.</div>
-        <img src="./About/guwund.webp" width="800px"
-            style="align-content:center; display: block; margin:auto; margin-top: 5vh; margin-bottom: 5vh;" />
-
-    <!-- Page Footer -->
-
-    <div class="footerO">
-        <div class="columns is-vcentered">
-            <div class="column is-three-quarters ml-4" style="text-align:left;">
-                <div>
-                    <a href="https://www.linkedin.com/in/yukti-malhan/" target="_blank" style="margin-left: 20px;">
-                        <img width="40px" src="./Gifs&Icons/linkedin.png" alt="LinkedIn" />
-                    </a>
-                    <a href="https://github.com/ymalhan0" target="_blank" style="margin-left: 20px;">
-                        <img width="40px" src="./Gifs&Icons/github.svg.png" alt="Github" />
-                    </a>
-                    <a href="https://medium.com/@yuktimalhan" target="_blank" style="margin-left: 20px;">
-                        <img width="40px" src="./Gifs&Icons/medium.png" alt="Medium" />
-                    </a>
-                    <a href="https://www.instagram.com/pies_customs/" target="_blank" style="margin-left: 20px;">
-                        <img width="40px" src="./Gifs&Icons/insta.png" alt="Instagram" />
-                    </a>
-
-                </div>
-                <p style="margin-left: 20px; margin-top: 10px;;">yuktimalhan@gmail.com<br />
-                    This portfolio is best viewed on desktop<br />
+<img src="./About/guwund.webp" style="align-content:center; display: block; margin:auto; margin-top: 5vh; margin-bottom: 5vh;" width="800px"/>
+<!-- Page Footer -->
+<div class="footerO">
+<div class="columns is-vcentered">
+<div class="column is-three-quarters ml-4" style="text-align:left;">
+<div>
+<a href="https://www.linkedin.com/in/yukti-malhan/" style="margin-left: 20px;" target="_blank">
+<img alt="LinkedIn" src="./Gifs&amp;Icons/linkedin.png" width="40px"/>
+</a>
+<a href="https://github.com/ymalhan0" style="margin-left: 20px;" target="_blank">
+<img alt="Github" src="./Gifs&amp;Icons/github.svg.png" width="40px"/>
+</a>
+<a href="https://medium.com/@yuktimalhan" style="margin-left: 20px;" target="_blank">
+<img alt="Medium" src="./Gifs&amp;Icons/medium.png" width="40px"/>
+</a>
+<a href="https://www.instagram.com/pies_customs/" style="margin-left: 20px;" target="_blank">
+<img alt="Instagram" src="./Gifs&amp;Icons/insta.png" width="40px"/>
+</a>
+</div>
+<p style="margin-left: 20px; margin-top: 10px;;">yuktimalhan@gmail.com<br/>
+                    This portfolio is best viewed on desktop<br/>
                     © yukti malhan 2023</p>
-            </div>
-            <div style="text-align:center; padding-right: 100px;">
-                <img width="350px" src="./Gifs&Icons/grundfooter.gif" />
-            </div>
-        </div>
-    </div>
-
+</div>
+<div style="text-align:center; padding-right: 100px;">
+<img src="./Gifs&amp;Icons/grundfooter.gif" width="350px"/>
+</div>
+</div>
+</div>
 <script id="topnav-js">(function(){var n=document.querySelector('.topnav');if(!n)return;var y=window.scrollY;window.addEventListener('scroll',function(){var c=window.scrollY;if(window.innerWidth<900&&c>y&&c>120)n.classList.add('tn-hide');else n.classList.remove('tn-hide');y=c;},{passive:true});})();</script>
+<script id="m-js">(function(){
+var mq=window.matchMedia('(max-width: 899px)');
+function sync(){document.querySelectorAll('details.m-more').forEach(function(d){if(!mq.matches){d.open=true}else if(!d.dataset.touched){d.open=false}})}
+document.querySelectorAll('details.m-more').forEach(function(d){d.querySelector('summary').addEventListener('click',function(){d.dataset.touched='1'})});
+sync();mq.addEventListener('change',sync);
+document.addEventListener('click',function(e){var m=document.querySelector('.m-menu[open]');if(m&&!m.contains(e.target))m.open=false;});
+var toc=document.querySelector('.m-toc');if(!toc)return;
+var items=JSON.parse(toc.dataset.items);var secs=items.map(function(x){return document.getElementById(x[1])});
+function draw(on){toc.querySelector('.m-dots').innerHTML=items.map(function(x,i){return i<on?'<span class="m-dot done"></span>':i==on?'<span class="m-cur"><span class="m-dot now"></span>'+x[0]+'</span>':'<span class="m-dot"></span>'}).join('');toc.setAttribute('aria-label','Section '+(on+1)+' of '+items.length+': '+items[on][0]);}
+var last=-1;function spy(){if(!mq.matches)return;var on=0;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<130)on=i});if(on!==last){last=on;draw(on)}}
+window.addEventListener('scroll',spy,{passive:true});spy();
+})();</script>
 </body>
-
 </html>
