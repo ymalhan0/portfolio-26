@@ -78,7 +78,7 @@
     gate.innerHTML = '<div class="ym-gate-card">' +
       '<span class="ym-gate-icon" aria-hidden="true">🔒</span>' +
       '<h2 id="ym-gate-title">Enter password to view</h2>' +
-      '<p>Password can be found on my resumé header</p>' +
+      '<p>Password can be found on my résumé header</p>' +
       '<form novalidate><label for="ym-gate-pw">Password</label>' +
       '<input id="ym-gate-pw" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="ym-gate-err">' +
       '<span class="ym-err" id="ym-gate-err" role="alert"></span>' +
